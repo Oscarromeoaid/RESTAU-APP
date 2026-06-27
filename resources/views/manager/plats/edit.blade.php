@@ -84,7 +84,7 @@
             </h6>
         </div>
         <div class="card-body">
-            <form action="{{ route('admin.plats.update', $plat) }}" method="POST" enctype="multipart/form-data">
+            <form action="{{ route('manager.plats.update', $plat) }}" method="POST" enctype="multipart/form-data">
                 @csrf @method('PUT')
                 <div class="row g-3">
 
@@ -164,7 +164,7 @@
                         <button type="submit" class="btn-save">
                             <i class="bi bi-check-lg me-1"></i> Enregistrer les modifications
                         </button>
-                        <a href="{{ route('admin.plats.index') }}" class="btn-cancel">Annuler</a>
+                        <a href="{{ route('manager.plats.index') }}" class="btn-cancel">Annuler</a>
                     </div>
                 </div>
             </form>
